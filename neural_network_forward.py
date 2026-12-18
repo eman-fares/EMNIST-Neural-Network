@@ -1,10 +1,8 @@
 
 import numpy as np
 
-
-# ==============================
 # Activation Functions
-# ==============================
+
 
 def sigmoid(z):
     """Sigmoid activation function."""
@@ -22,9 +20,8 @@ def softmax(z):
     return exp_z / np.sum(exp_z, axis=1, keepdims=True)
 
 
-# ==============================
 # Parameter Initialization
-# ==============================
+
 
 def initialize_parameters(layer_sizes, activation):
     """Initialize weights and biases."""
@@ -54,9 +51,9 @@ def initialize_parameters(layer_sizes, activation):
     return params
 
 
-# ==============================
+
 # Forward Propagation
-# ==============================
+
 
 def forward(X, params, activation):
     """Perform forward propagation through the neural network."""
